@@ -30,4 +30,4 @@ python Asynchronous/Asynchronous.py
 ```
 
 ### ผลการทำงาน
-![ผลลัพธ์ Asynchronous](my-network-concurrency-lab/Asynchronous/images/result_async.png)
+![ผลลัพธ์ Asynchronous](my-network-concurrency-lab/Asynchronous/Asynchronous/images/result_async.png)
