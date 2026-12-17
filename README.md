@@ -31,3 +31,5 @@ python Asynchronous/Asynchronous.py
 
 ### ผลการทำงาน
 ![ผลลัพธ์ Asynchronous](my-network-concurrency-lab/Asynchronous/Asynchronous/images/result_async.png)
+
+โปรแกรมใช้ Event Loop ตัวเดียวจัดการทั้ง 3 งานพร้อมกัน โดยเริ่มตามลำดับ yahoo, rbru และ ox แต่ได้รับคำตอบตามลำดับ ox (403), yahoo (429) และ rbru (200) แสดงว่าโปรแกรมไม่ต้องรอให้งานก่อนหน้าเสร็จก่อน โดย 403 คือเว็บปฏิเสธคำขอ และ 429 คือเว็บจำกัดจำนวนคำขอ
